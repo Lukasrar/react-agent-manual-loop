@@ -1,7 +1,7 @@
 [project]
 name = "react-agent-manual-loop"
 version = "0.1.0"
-description = "Add your description here"
+description = "A manual ReAct agent loop using Ollama, LangChain, and LangSmith"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
